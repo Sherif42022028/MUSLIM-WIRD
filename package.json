@@ -1,0 +1,29 @@
+{
+  "name": "muslim-wird-web",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "description": "WIRD (وِرد) — Official Islamic Landing & Android APK Distribution Website",
+  "scripts": {
+    "dev": "vite --port 5175",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview --port 4175",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.0.10",
+    "@types/react-dom": "~19.0.4",
+    "@vitejs/plugin-react": "^4.5.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
