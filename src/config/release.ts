@@ -14,21 +14,21 @@ export interface ReleaseNoteItem {
 
 const APP_REPO_OWNER = 'Sherif42022028';
 const APP_REPO_NAME = 'WIRD';
-const LATEST_VERSION = '1.0.3';
+const LATEST_VERSION = '1.0.4';
 const APK_FILENAME = `WIRD-v${LATEST_VERSION}-arm64.apk`;
 
 export const RELEASE_CONFIG = {
   appNameAr: 'وِرد',
   appNameEn: 'WIRD',
   version: LATEST_VERSION,
-  versionCode: 4,
+  versionCode: 5,
   releaseDate: '2026-12-17',
   fileName: APK_FILENAME,
   sizeLabel: '38.11 MB',
   architecture: 'arm64-v8a',
   minAndroid: 'Android 7.0+ (API 24)',
   packageId: 'com.wird.app',
-  sha256: 'E276CB7E15975DF339AB575D33AADB62611A4673D441411D0F31DEA41A1C04EC',
+  sha256: '4C9C753C5AA10405F0EB5AABE0C40E79CA1E8A1DABAFE7EAE8BA7C8152A539E5',
   githubRepoUrl: `https://github.com/${APP_REPO_OWNER}/${APP_REPO_NAME}`,
   githubReleasesUrl: `https://github.com/${APP_REPO_OWNER}/${APP_REPO_NAME}/releases`,
   webRepoUrl: 'https://github.com/Sherif42022028/MUSLIM-WIRD',
@@ -38,6 +38,22 @@ export const RELEASE_CONFIG = {
 } as const;
 
 export const RELEASE_HISTORY: readonly ReleaseNoteItem[] = [
+  {
+    version: '1.0.4',
+    date: '2026-12-17',
+    titleAr: 'توحيد جميع المواقيت بنظام 12 ساعة (ص / م)',
+    titleEn: 'Unified 12-Hour Clock Format Across App',
+    highlightsAr: [
+      'تحويل مواقيت الصلاة في الرئيسية والجدول الشهري لنظام 12 ساعة طبيعي (ص / م بالعربية و AM / PM بالإنجليزية).',
+      'تحويل أوقات تذكيرات الإشعارات المحددة مسبقاً لنفس نظام الـ 12 ساعة.',
+      'ضمان ثبات صيغة الوقت على جميع أجهزة أندرويد دون اختلافات بين المصنّعين.',
+    ],
+    highlightsEn: [
+      'Switched Home prayer strip, Today view, and Monthly Timetable to natural 12-hour AM/PM format.',
+      'Converted all notification reminder time presets and labels to 12-hour display.',
+      'Guaranteed deterministic 12-hour formatting across all Android OEMs.',
+    ],
+  },
   {
     version: '1.0.3',
     date: '2026-12-17',
