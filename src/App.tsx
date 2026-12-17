@@ -45,6 +45,12 @@ export function App(): React.JSX.Element {
     document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
   }, [lang, isRtl]);
 
+  const qrTargetUrl = RELEASE_CONFIG.apkDownloadUrl.startsWith('http')
+    ? RELEASE_CONFIG.apkDownloadUrl
+    : typeof window !== 'undefined'
+      ? `${window.location.origin}${RELEASE_CONFIG.apkDownloadUrl}`
+      : RELEASE_CONFIG.fallbackMirrorUrl;
+
   const handleCopySha = async (): Promise<void> => {
     try {
       await navigator.clipboard.writeText(RELEASE_CONFIG.sha256);
@@ -313,7 +319,7 @@ export function App(): React.JSX.Element {
               <div className="flex items-center gap-4 rounded-2xl border border-wird-gold/25 bg-wird-bg/70 p-4 lg:col-span-4 lg:flex-col lg:text-center">
                 <div className="shrink-0 rounded-xl bg-[#FAF5E6] p-2.5 shadow-inner ring-1 ring-wird-gold/40">
                   <QRCodeSVG
-                    value={RELEASE_CONFIG.apkDownloadUrl}
+                    value={qrTargetUrl}
                     size={104}
                     bgColor="#FAF5E6"
                     fgColor="#0B211B"

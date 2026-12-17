@@ -34,7 +34,8 @@ export const RELEASE_CONFIG = {
   webRepoUrl: 'https://github.com/Sherif42022028/MUSLIM-WIRD',
   apkDownloadUrl:
     (import.meta.env.VITE_APK_DOWNLOAD_URL as string | undefined)?.trim() ||
-    `https://github.com/${APP_REPO_OWNER}/${APP_REPO_NAME}/releases/download/v${LATEST_VERSION}/${APK_FILENAME}`,
+    `/downloads/${APK_FILENAME}`,
+  fallbackMirrorUrl: `https://github.com/${APP_REPO_OWNER}/${APP_REPO_NAME}/raw/main/releases/${APK_FILENAME}`,
 } as const;
 
 export const RELEASE_HISTORY: readonly ReleaseNoteItem[] = [

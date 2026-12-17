@@ -5,6 +5,7 @@ dist/
 .env.local
 .env.*.local
 *.apk
+!public/downloads/WIRD-v1.0.4-arm64.apk
 *.aab
 *.log
 .DS_Store
